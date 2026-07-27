@@ -9,5 +9,5 @@ Console.WriteLine ("Hobi:  " + "BERENANG");
 Console.WriteLine ("ALASAN:  " + "INGIN MEMBUAT GAME SENDIRI");
 Console.WriteLine ("ASAL SEKOLAH:  " + "SMPN 12 MALANG");
 Console.WriteLine("================================");
-
+Console.WriteLine("Terima kasih!");
 
