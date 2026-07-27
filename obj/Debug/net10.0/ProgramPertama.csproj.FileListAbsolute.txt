@@ -1,0 +1,28 @@
+D:\Tugas\ClassLibrary1\pemrograman kelas 10\kelas 10\program 01\ProgramPertama\bin\Debug\net10.0\ProgramPertama.exe
+D:\Tugas\ClassLibrary1\pemrograman kelas 10\kelas 10\program 01\ProgramPertama\bin\Debug\net10.0\ProgramPertama.deps.json
+D:\Tugas\ClassLibrary1\pemrograman kelas 10\kelas 10\program 01\ProgramPertama\bin\Debug\net10.0\ProgramPertama.runtimeconfig.json
+D:\Tugas\ClassLibrary1\pemrograman kelas 10\kelas 10\program 01\ProgramPertama\bin\Debug\net10.0\ProgramPertama.dll
+D:\Tugas\ClassLibrary1\pemrograman kelas 10\kelas 10\program 01\ProgramPertama\bin\Debug\net10.0\ProgramPertama.pdb
+D:\Tugas\ClassLibrary1\pemrograman kelas 10\kelas 10\program 01\ProgramPertama\obj\Debug\net10.0\ProgramPertama.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tugas\ClassLibrary1\pemrograman kelas 10\kelas 10\program 01\ProgramPertama\obj\Debug\net10.0\ProgramPertama.AssemblyInfoInputs.cache
+D:\Tugas\ClassLibrary1\pemrograman kelas 10\kelas 10\program 01\ProgramPertama\obj\Debug\net10.0\ProgramPertama.AssemblyInfo.cs
+D:\Tugas\ClassLibrary1\pemrograman kelas 10\kelas 10\program 01\ProgramPertama\obj\Debug\net10.0\ProgramPertama.csproj.CoreCompileInputs.cache
+D:\Tugas\ClassLibrary1\pemrograman kelas 10\kelas 10\program 01\ProgramPertama\obj\Debug\net10.0\ProgramPertama.dll
+D:\Tugas\ClassLibrary1\pemrograman kelas 10\kelas 10\program 01\ProgramPertama\obj\Debug\net10.0\refint\ProgramPertama.dll
+D:\Tugas\ClassLibrary1\pemrograman kelas 10\kelas 10\program 01\ProgramPertama\obj\Debug\net10.0\ProgramPertama.pdb
+D:\Tugas\ClassLibrary1\pemrograman kelas 10\kelas 10\program 01\ProgramPertama\obj\Debug\net10.0\ProgramPertama.genruntimeconfig.cache
+D:\Tugas\ClassLibrary1\pemrograman kelas 10\kelas 10\program 01\ProgramPertama\obj\Debug\net10.0\ref\ProgramPertama.dll
+C:\Users\ADMIN\ProgramPertama\bin\Debug\net10.0\ProgramPertama.exe
+C:\Users\ADMIN\ProgramPertama\bin\Debug\net10.0\ProgramPertama.deps.json
+C:\Users\ADMIN\ProgramPertama\bin\Debug\net10.0\ProgramPertama.runtimeconfig.json
+C:\Users\ADMIN\ProgramPertama\bin\Debug\net10.0\ProgramPertama.dll
+C:\Users\ADMIN\ProgramPertama\bin\Debug\net10.0\ProgramPertama.pdb
+C:\Users\ADMIN\ProgramPertama\obj\Debug\net10.0\ProgramPertama.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\ProgramPertama\obj\Debug\net10.0\ProgramPertama.AssemblyInfoInputs.cache
+C:\Users\ADMIN\ProgramPertama\obj\Debug\net10.0\ProgramPertama.AssemblyInfo.cs
+C:\Users\ADMIN\ProgramPertama\obj\Debug\net10.0\ProgramPertama.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\ProgramPertama\obj\Debug\net10.0\ProgramPertama.dll
+C:\Users\ADMIN\ProgramPertama\obj\Debug\net10.0\refint\ProgramPertama.dll
+C:\Users\ADMIN\ProgramPertama\obj\Debug\net10.0\ProgramPertama.pdb
+C:\Users\ADMIN\ProgramPertama\obj\Debug\net10.0\ProgramPertama.genruntimeconfig.cache
+C:\Users\ADMIN\ProgramPertama\obj\Debug\net10.0\ref\ProgramPertama.dll
